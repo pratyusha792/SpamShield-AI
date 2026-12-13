@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-ink-950 text-slate-200 font-sans antialiased; background-image:
+  radial-gradient(900px 500px at 85% -10%, rgba(139,92,246,.16), transparent 60%),
+  radial-gradient(800px 500px at 0% 0%, rgba(34,211,238,.10), transparent 55%); background-attachment: fixed; }
+h1,h2,h3 { @apply font-display tracking-tight text-white; }
+.glass { @apply bg-white/[0.04] backdrop-blur-xl border border-white/10 rounded-2xl; }
+.field { @apply w-full rounded-xl bg-ink-900/70 border border-white/10 px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-cyanx/60 focus:border-cyanx/40; }
+@keyframes scan { 0% { transform: translateY(-100%);} 100% { transform: translateY(400%);} }
+@keyframes fadein { from { opacity: 0; transform: translateY(6px);} to { opacity: 1; transform: none;} }
+.page { animation: fadein .35s ease both; }
+@media (prefers-reduced-motion: reduce) { .page, .scan { animation: none !important; } }
